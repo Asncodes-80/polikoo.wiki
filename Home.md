@@ -1,6 +1,8 @@
 Welcome to the polikoo!
 Polikoo is a brand new for try your chance with total of IP address!
 
+![Node.js](https://drive.google.com/file/d/1G-FJInbtscZhBHzzCz8W4EQt4nkd0bMa/view)
+
 # Prerequisites:
 
 **Frontend --client-side:**
@@ -60,3 +62,5 @@ This is a concept and final project for my Web design course and my idea is uniq
 
 
 
+
+***
